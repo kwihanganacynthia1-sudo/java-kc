@@ -1,5 +1,7 @@
 package question2;
 
+import static com.sun.tools.javac.jvm.ByteCodes.illegal;
+
 public class Employee {
     private int employeeId;
     private String employeeName;
@@ -17,6 +19,7 @@ public class Employee {
     }
 
     public String getEmployeeName() {
+
         return employeeName;
     }
 
@@ -29,28 +32,31 @@ public class Employee {
     }
 
     public void setEmployeeId(int employeeId) {
+
         this.employeeId = employeeId;
     }
 
     public void setEmployeeName(String employeeName) {
+
         this.employeeName = employeeName;
     }
 
     public void setEmployeeStatus(String employeeStatus) {
+
         this.employeeStatus = employeeStatus;
     }
 
     public void setSalary(double salary) {
+
         this.salary = salary;
     }
-    if (salary < 0){
-        System.out.println("Invalid salary! Salary cannot be negative. Setting to 0.");
-        this.salary = 0;
- else  {
-        this.salary=salary;
-        }
+//    if (salary < 0){
+//        System.out.println("Invalid salary! Salary cannot be negative. Setting to 0.");
+//        this.salary = 0;
+// else  {
+//        this.salary=salary;
+//        }
 
-        }
     public void displayinfo(){
         System.out.println("---------employee info-----------");
         System.out.println("ID     : " + employeeId);
@@ -58,7 +64,17 @@ public class Employee {
         System.out.println("Status : " + employeeStatus);
         System.out.println("Salary : $" + salary);
     }
+
+    @Override
+    public String toString() {
+        return "Employee{" +
+                "employeeId=" + employeeId +
+                ", employeeName='" + employeeName + '\'' +
+                ", employeeStatus='" + employeeStatus + '\'' +
+                ", salary=" + salary +
+                '}';
     }
+}
 
 
 
